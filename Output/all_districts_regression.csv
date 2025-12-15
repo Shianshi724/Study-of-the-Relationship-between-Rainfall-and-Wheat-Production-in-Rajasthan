@@ -1,0 +1,11 @@
+district,coef,se,t_stat,p_value,significance,production
+Kota,433.57724,346.9198,1.249791,0.22342649,Not statistically significant,
+Jhalawar,440.66403,550.80731,0.80003297,0.4315398,Not statistically significant,
+Hanumangarh,742.93127,384.01682,1.9346321,0.064907618,Not statistically significant,
+Ganganagar,552.1015,348.12485,1.5859298,0.12584451,Not statistically significant,
+Chittaurgarh,53.139805,554.52789,0.095828913,0.92445213,Not statistically significant,
+Bundi,232.01765,328.97086,0.70528328,0.4874233,Not statistically significant,
+Bhilwara,-170.96445,368.3089,-0.46418768,0.64669639,Not statistically significant,
+Bharatpur,664.55774,272.3754,2.4398599,0.022454994,Statistically significant at 5% level,
+Baran,309.18176,415.70599,0.74375105,0.46424681,Not statistically significant,
+Alwar,1088.3107,341.30362,3.1886878,0.003947268,Statistically significant at 1% level,
